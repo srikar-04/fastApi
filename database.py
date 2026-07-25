@@ -24,3 +24,6 @@ def get_db():
         yield db
     finally:
         db.close()
+
+# createEngine function takes db url and creates a db engine. (where does this engine present? is it present locally ?)
+# 
